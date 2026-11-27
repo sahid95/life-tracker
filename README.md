@@ -1,24 +1,18 @@
-# Life Tracker v3.1 • Ultimate Premium Restored
+# Life Tracker v3.2 — Finance & Reports Update
 
-Mobile-first personal life management PWA. This release combines the complete v2.0 tracker modules with a refreshed premium responsive interface and persistent light/dark theme.
+Mobile-first, local-first personal tracker.
 
-## Included modules
-- Dashboard and daily checklist
-- Five daily prayer checklist
-- Daily habits and custom tasks
-- Honours, English and other study sessions
-- Health log: sleep, water, exercise, mood and notes
-- Income, expenses, monthly budget and finance CSV
-- 6-day day / 6-day night shift cycle planner
-- Goals with progress controls
-- Career and skill practice tracker
-- Monthly and yearly reports
-- JSON backup and restore
-- Optional browser notification permission
-- Light / dark appearance
+## Updates in v3.2
+- Removed home page daily motivational quote card.
+- Removed home page 7-day progress widget.
+- Added current balance calculation: opening balance + all income - all expenses.
+- Added an editable opening balance setting.
+- Added monthly expense category breakdown.
+- Added selectable date-based daily history report (tasks, prayer completion, study time, health sleep, income, expenses and transactions).
+- Improved ISO date handling for date stability on devices.
+- Updated service-worker cache version to refresh the new build.
 
-## Privacy
-Data is stored locally in this browser using localStorage. No account, analytics, camera, gallery, contacts, microphone or location access is used. Export JSON backups regularly. Clearing browser site data can erase app data.
-
-## Install / update
-Upload the contents of this folder to the root of your GitHub Pages repository, replacing the old app files. Open the site and refresh. If an old version remains, close the installed PWA/browser tab, clear only this site's cached files if needed, then reopen. Keep a JSON backup before replacing an existing app.
+## Data & privacy
+- Data remains in the browser's local storage on this device.
+- Use JSON backup regularly. Browser storage can be cleared by the device/browser and is not cloud-synced.
+- This package has not been deployed to or tested on the user's GitHub Pages instance.
